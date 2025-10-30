@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #eee;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+nav {
+    background-color: #000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+footer {
+    font-style: italic;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+body.login-page {
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 400px;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+}
+
+.login-container h2 {
+    margin-top: 0;
+    text-align: left;
+    font-size: 1.5em;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+
+@media (max-width: 550px) {
+    main {
+        width: 95%;
+        margin: 0 auto;
+        box-sizing: content-box;
+    }
+
+    body.login-page {
+        display: block;
+        min-height: auto;
+    }
+
+    .login-container {
+        width: 100%;
+        margin: 0;
+        border: none;
+    }
+}
